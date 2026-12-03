@@ -1,0 +1,13 @@
+{
+  "name": "prime-xi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db:migrate": "wrangler d1 migrations apply prime-xi --local",
+    "db:seed": "wrangler d1 execute prime-xi --local --file=data-raw/seed.sql",
+    "dev": "wrangler pages dev public --port 8788"
+  },
+  "devDependencies": {
+    "wrangler": "^4.40.0"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+.wrangler/
+data-raw/
+.dev.vars
+
+# Généré par scripts/build_catalog.py (identité des cartes secrètes)
+functions/_lib/secret.js
+__pycache__/

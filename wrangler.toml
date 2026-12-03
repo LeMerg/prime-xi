@@ -1,0 +1,13 @@
+name = "prime-xi"
+pages_build_output_dir = "public"
+compatibility_date = "2026-09-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "prime-xi"
+database_id = "b61832e6-851a-4577-b52c-27967989bab1"
+migrations_dir = "migrations"
+
+[vars]
+# Identifiant public de l'application Discord (le secret, lui, est enregistré à part : wrangler pages secret put)
+DISCORD_CLIENT_ID = "1561811969621758075"
