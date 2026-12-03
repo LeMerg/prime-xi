@@ -1,25 +1,30 @@
 # Prime XI
 
-Jeu web de collection de cartes de footballeurs. Chaque carte montre un joueur à son meilleur niveau, à son « prime ».
+A web card collecting game about footballers. Every card shows a player at the peak of their career, their "prime".
 
-👉 **En ligne : https://prime-xi.pages.dev**
+👉 **Live: https://prime-xi.pages.dev**
 
-## Fonctionnalités
+![Home](screenshots/home.png)
+![Rarities](screenshots/rarities.png)
 
-- Ouverture de boosters avec plusieurs niveaux de rareté, jusqu'à une carte GOAT unique et secrète
-- Albums par club à compléter
-- Marché, enchères et échanges entre joueurs
-- Matchs et mode classé avec saisons hebdomadaires
-- Missions, titres, amis, cadeaux et parrainage
-- Chat et messages privés
+## Features
 
-Tout ce qui compte (tirages, argent, cartes) est géré côté serveur pour éviter la triche.
+- Over 7,800 players to collect
+- Pack opening with several rarity tiers, up to a single secret GOAT card
+- Club albums to complete
+- Market, auctions and trades between players
+- Matches and a ranked mode with weekly seasons
+- Missions, titles, friends, gifts and referrals
+- Chat and private messages
+- Available in English and French
 
-## Stack
+Everything that matters (pulls, money, cards) is handled server-side to prevent cheating.
 
-HTML, CSS et JavaScript sans framework, Cloudflare Pages Functions, Cloudflare D1 (SQLite), scripts Python pour construire le catalogue.
-Données joueurs : Wikidata. Photos : Wikimedia Commons, sous leurs licences respectives avec les auteurs crédités.
+## Tech stack
+
+Vanilla HTML, CSS and JavaScript, Cloudflare Pages Functions, Cloudflare D1 (SQLite), Python scripts to build the card catalog.
+Player data: Wikidata. Photos: Wikimedia Commons, under their respective licenses with authors credited.
 
 ---
 
-© 2026 LeMerg. Tous droits réservés. Code consultable uniquement, voir [LICENSE](LICENSE).
+© 2026 LeMerg. All rights reserved. Source available for viewing only, see [LICENSE](LICENSE).
